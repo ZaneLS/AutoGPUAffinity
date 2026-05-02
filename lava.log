@@ -1,0 +1,6 @@
+[2026-01-03 02:36:07.947] [lava] [error] VkResult: VK_ERROR_DEVICE_LOST
+[2026-02-26 07:51:16.663] [lava] [error] glfw: 65544 - Win32: Failed to set video mode: Invalid parameter
+[2026-02-26 07:51:16.676] [lava] [error] VkResult: VK_ERROR_OUT_OF_HOST_MEMORY
+[2026-02-26 07:51:16.676] [lava] [error] create device
+[2026-02-26 07:52:08.629] [lava] [error] glfw: 65540 - Invalid window size 0x0
+[2026-02-26 07:52:08.629] [lava] [error] create fullscreen window (state)
